@@ -1,0 +1,89 @@
+{
+  "surplusItems": [
+    {
+      "id": "1781810525114-e950c07a76f668",
+      "name": "",
+      "quantity": 0,
+      "unit": "",
+      "price": "10",
+      "deadline": "Retirada ate hoje",
+      "storage": "Conservacao nao informada. Validade nao informada",
+      "status": "Vendido"
+    },
+    {
+      "id": "1781810400980-495a65f06f93a8",
+      "name": "",
+      "quantity": 11,
+      "unit": "",
+      "price": "",
+      "deadline": "Retirada ate hoje",
+      "storage": "Conservacao nao informada. Validade nao informada",
+      "status": "Aguardando retirada"
+    },
+    {
+      "id": "1",
+      "name": "Combo paes e salgados",
+      "quantity": 12,
+      "unit": "unidades",
+      "price": "R$ 14,90",
+      "deadline": "Retirada ate 19:30",
+      "storage": "Balcao aquecido, consumir hoje",
+      "status": "Vendido"
+    },
+    {
+      "id": "2",
+      "name": "Marmita de frango",
+      "quantity": 6,
+      "unit": "porcoes",
+      "price": "R$ 11,50",
+      "deadline": "Retirada ate 20:00",
+      "storage": "Refrigerado, validade ate 22:00",
+      "status": "Poucas unidades"
+    },
+    {
+      "id": "3",
+      "name": "Cesta de hortifruti",
+      "quantity": 4,
+      "unit": "cestas",
+      "price": "R$ 9,90",
+      "deadline": "Retirada ate 18:45",
+      "storage": "Ambiente fresco, consumir em 24h",
+      "status": "Reservas abertas"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "1781810558581-1e2144df376ed8",
+      "surplusId": "1781810400980-495a65f06f93a8",
+      "productName": "",
+      "quantity": 1,
+      "status": "Reservado",
+      "createdAt": "2026-06-18T19:22:38.582Z"
+    }
+  ],
+  "donations": [
+    {
+      "id": "1781810412618-3ce73b358b037",
+      "food": "",
+      "ngo": "",
+      "quantity": "",
+      "pickupTime": "",
+      "createdAt": "2026-06-18T19:20:12.618Z"
+    }
+  ],
+  "users": [],
+  "history": [
+    "Excedente atualizado:  - Vendido",
+    "Reserva concluida:  - 1 ",
+    "Excedente atualizado:  - Publicado",
+    "Excedente atualizado:  - Publicado",
+    "Produto publicado:  - 0 ",
+    "Doacao registrada:  de  para ",
+    "Produto publicado:  - 0 ",
+    "Excedente atualizado: Combo paes e salgados - Vendido",
+    "Excedente atualizado: Combo paes e salgados - Vendido",
+    "Venda concluida: Combo paes e salgados - 8 unidades",
+    "Doacao registrada: 15 paes franceses para ONG Mesa Amiga",
+    "Retirada confirmada: Marmita de frango - 2 porcoes"
+  ]
+}

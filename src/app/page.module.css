@@ -1,0 +1,533 @@
+.loginPage,
+.appPage {
+  min-height: 100vh;
+  color: #203424;
+  background:
+    radial-gradient(circle at top left, rgba(255, 199, 89, 0.35), transparent 30rem),
+    linear-gradient(135deg, #fff8e8 0%, #edf8e9 48%, #f6f0df 100%);
+}
+
+.loginPage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 440px);
+  align-items: center;
+  gap: 32px;
+  padding: clamp(20px, 5vw, 72px);
+}
+
+.loginHero,
+.loginCard,
+.card,
+.confirmationCard,
+.donationCard {
+  border: 1px solid rgba(47, 125, 50, 0.16);
+  border-radius: 34px;
+  background: rgba(255, 253, 244, 0.88);
+  box-shadow: 0 24px 70px rgba(49, 85, 58, 0.13);
+}
+
+.loginHero {
+  min-height: 620px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 5vw, 64px);
+}
+
+.loginCard {
+  padding: clamp(24px, 4vw, 38px);
+}
+
+.brand,
+.navLinks,
+.itemActions {
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 900;
+}
+
+.brandButton {
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.logoMark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 14px;
+  color: #fffdf4;
+  background: #2f7d32;
+  box-shadow: 0 12px 24px rgba(47, 125, 50, 0.2);
+}
+
+.eyebrow,
+.sectionHeader span {
+  color: #c05a19;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.loginIntro h1,
+.panelTitle h1,
+.sectionHeader h1,
+.confirmationCard h1,
+.donationCard h1 {
+  margin-top: 14px;
+  font-size: clamp(2.1rem, 6vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.07em;
+}
+
+.loginIntro p,
+.panelTitle p,
+.confirmationCard p,
+.donationCard p {
+  max-width: 680px;
+  margin-top: 20px;
+  color: #536b58;
+  font-size: clamp(1rem, 2vw, 1.16rem);
+  line-height: 1.7;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.form label {
+  display: grid;
+  gap: 8px;
+  color: #31553a;
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  border: 1px solid #d7dfc9;
+  border-radius: 16px;
+  padding: 13px 14px;
+  color: #203424;
+  background: #fffdf4;
+  font: inherit;
+}
+
+.form textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: 3px solid rgba(47, 125, 50, 0.18);
+  border-color: #2f7d32;
+}
+
+.form button,
+.textButton,
+.itemActions button,
+.nearbyCard button,
+.confirmationCard button,
+.navLinks button {
+  border: 0;
+  border-radius: 999px;
+  font-weight: 900;
+  cursor: pointer;
+  font: inherit;
+}
+
+.form button {
+  padding: 14px 20px;
+  color: #fffdf4;
+  background: #2f7d32;
+  box-shadow: 0 14px 28px rgba(47, 125, 50, 0.22);
+}
+
+.textButton {
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px 20px;
+  color: #2f7d32;
+  background: #fff0bd;
+}
+
+.appPage {
+  padding: 24px clamp(18px, 4vw, 64px) 64px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto 28px;
+}
+
+.navLinks {
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid rgba(47, 125, 50, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.navLinks button {
+  padding: 10px 14px;
+  color: #31553a;
+  background: transparent;
+  font-size: 0.92rem;
+}
+
+.navLinks button:hover,
+.navLinks .activeNav {
+  color: #fffdf4;
+  background: #2f7d32;
+}
+
+.panelShell {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.card,
+.confirmationCard,
+.donationCard {
+  padding: clamp(22px, 4vw, 38px);
+}
+
+.panelTitle {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.summaryPill {
+  padding: 12px 16px;
+  border-radius: 999px;
+  color: #8c430f;
+  background: #fff0bd;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.inlineSuccess {
+  margin-top: 24px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  color: #244028;
+  background: #dff3cf;
+  font-weight: 900;
+}
+
+.alertGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.alertCard,
+.alertCardStatic {
+  padding: 18px;
+  border: 1px solid #e1e8d8;
+  border-radius: 20px;
+  background: #f6f1df;
+  text-align: left;
+}
+
+.alertCard {
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.alertCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(49, 85, 58, 0.12);
+}
+
+.alertCard span,
+.alertCardStatic span {
+  color: #c05a19;
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.alertCard p,
+.alertCardStatic p {
+  margin-top: 8px;
+  color: #31553a;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.itemList {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.itemCard {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 18px;
+  padding: 16px;
+  border: 1px solid #e1e8d8;
+  border-radius: 24px;
+  background: #fffdf4;
+}
+
+.itemImage {
+  min-height: 150px;
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(47, 125, 50, 0.75), rgba(255, 179, 71, 0.82)),
+    url("/window.svg");
+  background-position: center;
+  background-size: cover;
+}
+
+.itemInfo h2 {
+  font-size: 1.3rem;
+}
+
+.itemInfo p {
+  margin-top: 8px;
+  color: #637463;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #8c430f;
+  background: #fff0bd;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.itemInfo dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.itemInfo dl div {
+  padding: 10px;
+  border-radius: 14px;
+  background: #f6f1df;
+}
+
+.itemInfo dt {
+  color: #6a7b68;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.itemInfo dd {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.itemActions {
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.itemActions button {
+  padding: 9px 12px;
+  color: #31553a;
+  background: #eaf5df;
+}
+
+.nearbyList {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.nearbyCard {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid #e1e8d8;
+  border-radius: 24px;
+  background: #fffdf4;
+}
+
+.nearbyCard h2 {
+  margin-top: 10px;
+  font-size: 1.25rem;
+}
+
+.nearbyCard p {
+  margin-top: 6px;
+  color: #637463;
+}
+
+.nearbyCard dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.nearbyCard dl div {
+  padding: 10px;
+  border-radius: 14px;
+  background: #f6f1df;
+}
+
+.nearbyCard dt {
+  color: #6a7b68;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.nearbyCard dd {
+  margin-top: 4px;
+  font-weight: 900;
+}
+
+.nearbyCard button {
+  padding: 11px 14px;
+  color: #fffdf4;
+  background: #2f7d32;
+  white-space: nowrap;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.donationCard {
+  color: #fffdf4;
+  background: linear-gradient(135deg, #31553a, #234128);
+}
+
+.donationCard .eyebrow,
+.donationCard p,
+.donationCard label {
+  color: #ffe7a6;
+}
+
+.donationCard .form input {
+  background: #fffdf4;
+}
+
+.confirmationCard {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  color: #fffdf4;
+  background: linear-gradient(135deg, #2f7d32, #234128);
+}
+
+.confirmationCard .eyebrow,
+.confirmationCard p {
+  color: #ffe7a6;
+}
+
+.confirmationIcon {
+  display: grid;
+  width: 72px;
+  height: 72px;
+  place-items: center;
+  border-radius: 24px;
+  color: #244028;
+  background: #ffd56a;
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+
+.confirmationCard button {
+  padding: 14px 20px;
+  color: #244028;
+  background: #ffd56a;
+}
+
+.historyList {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.historyList article {
+  padding: 18px;
+  border-radius: 18px;
+  color: #31553a;
+  background: #f6f1df;
+  font-weight: 800;
+}
+
+@media (max-width: 860px) {
+  .loginPage {
+    grid-template-columns: 1fr;
+  }
+
+  .loginHero {
+    min-height: auto;
+    gap: 80px;
+  }
+
+  .panelTitle {
+    display: grid;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navLinks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 24px;
+  }
+
+  .itemCard,
+  .alertGrid,
+  .nearbyCard,
+  .nearbyCard dl,
+  .formRow,
+  .itemInfo dl {
+    grid-template-columns: 1fr;
+  }
+
+  .summaryPill,
+  .form button,
+  .nearbyCard button,
+  .textButton {
+    width: 100%;
+    text-align: center;
+  }
+}
